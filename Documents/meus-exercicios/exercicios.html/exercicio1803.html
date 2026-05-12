@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi App Toolbar</title>
+</head>
+
+<body>
+    <nav class="toolbar">
+        <div class="grp grp--brand">
+            <strong>MiApp</strong>
+        </div>
+        <div class="grp grp--search">
+            <input type="search" placeholder="Buscar…" arialabel="Buscar" />
+            <button class="btn btn--ghost">Atajos</button>
+        </div>
+        <div class="grp grp--primary">
+            <button class="btn">Nuevo</button>
+            <button class="btn">Guardar</button>
+        </div>
+        <div class="grp grp--secondary">
+            <button class="btn btn--ghost">Compartir</button>
+            <button class="btn btn--ghost">Exportar</button>
+        </div>
+        <div class="grp grp--user">
+            <img class="avatar" src="https://i.pravatar.cc/40?img=5" alt="Usuario" />
+            <span>Selma</span>
+        </div>
+    </nav>
+</body>
+
+</html>
+<style>
+    * {
+        box-sizing: border-box;
+    }   
+    body {
+        font-family: sans-serif;
+        background-color: #e0e0e0;
+        padding: 20px ;
+    }
+
+    /* contenedor principal oscuro com bordes redondeados   */
+    .toolbar {
+        display: flex;
+        flex-wrap: wrap;/* Permite que los elementos se ajusten a la siguiente línea si no caben en una sola fila */
+        align-items: center;
+        justify-content: space-between;
+        padding: 15px 20px;
+        border-radius: 10px;
+        background-color: #055563;
+        display: flex;
+        gap: 15px;
+        color: rgb(29, 13, 13);
+    
+         
+    }
+    
+      /* El grupo de búsqueda con fondo oscuro y bordes redondeados */
+    .grp.grp--search {
+
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        background-color: #0a9396;
+        padding: 5px;
+        border-radius: 6px;
+        border: solid 1px #055563;
+        flex-grow: 1; /* Permite que el grupo de búsqueda ocupe el espacio disponible entre el grupo de marca y los botones de acción */
+        max-width: 350px; /* Limita el ancho máximo del grupo de búsqueda para evitar que se extienda demasiado en pantallas grandes */ 
+
+
+    }
+   
+ .grp.grp--search imput
+    {
+         background-color: transparent;
+         color: #fff;
+         border: none; 
+         outline: none;
+         width: 100%;
+   }  
+ /* Botones estilos "ghost"() compartir, Exportat, Atajos) */
+  .btn {
+    background-color: transparente rgb(255, 255, 255, 0.2);
+    color: #171a16;
+    border: 1px solid #fff;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    }
+    /* El grupo de acciones principales (Nuevo, Guardar) */
+  .btn--primary {
+    background-color: #0a9396;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+     }
+/*Esta clave forza los botones a seguite linea. El grupo de acciones secundarias (Compartir, Exportar) */
+ .grp--secondary 
+ {
+   flex-basis: 100%;/ocupa toda la linea y fuerza a los botones a seguir en la siguiente linea, creando un salto de linea entre los botones primarios y secundarios.
+   display: flex;/* Permite que los botones secundarios se alineen horizontalmente dentro de su grupo */
+    gap: 10x; /* Espacio entre los botones secundarios compartie e exportar*/
+    margin-top: 10px; /* Espacio entre los botones primarios y secundarios */
+    border-top: 15px solid transparent; /* Espacio entre los botones primarios y secundarios */
+ /* El grupo de usuario con avatar  */
+.grp--actions {
+    margin-left: auto; /* Empuja el grupo de acciones hacia la derecha */
+    display: flex; /* Permite que los botones de acción se alineen horizontalmente */
+    gap: 10px; /* Espacio entre los botones de acción */
+ }
+ .grp--user {
+    display: flex; /* Permite que el avatar y el nombre de usuario se alineen horizontalmente */
+    align-items: center; /* Centra verticalmente el avatar y el nombre de usuario */
+    gap: 8px; /* Espacio entre el avatar y el nombre de usuario */ 
+    margin-left: auto;
+ }
+ .avatar {
+    width: 32px;/* Tamaño del avatar */
+    height: 32px;/* Tamaño del avatar */
+    border-radius: 50%;
+    border: 2px solid #fff; /* Borde blanco alrededor del avatar */;
+ }
+ 
+</style>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablas y Formularios</title>
+    <link rel="stylesheet" href="style.css">
+Fecha de nacimiento:</label>
+                    <input type="date" id="fecha" fecha de nascimiento="requerido">
+
+                </div>
+                <div class="campo">
+                    <label for="Genero"></label></head>
+<body>
+    <header>
+        <h1>Tabla Y Formulario</h1>
+    </header>
+    <div class="contenedor-principal">
+        <section class="seccion-tabla">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Email</th>
+                        <th>Fecha de Nascimiento</th>
+                        <th>Genero</th>
+                    </tr>
+                    <td>Ana Garcia</td>
+                    <td>Ana@mail.com</td>
+                    <td>12/05/1995</td>
+                    <td>Feminino</td>
+                    <tr>
+                        <td>Juan Perez</td>
+                        <td>juan@mail.com</td>
+                        <td>22/08/1990</td>
+                        <td>Masculino</td>
+                    </tr>
+                    <tr>
+                        <td>Lucia Fernandez</td>
+                        <td>luci@mail.com</td>
+                        <td>05/01/1997</td>
+                        <td>Feminino</td>
+                    </tr>
+                </thead>
+            </table>
+        </section>
+         <sectionclass="seccion-formulario">
+            <form action="#">
+                <div class="campo">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="requerido">
+                </div>
+                <div class="campo">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" email="requridoo">
+                </div>
+                <div class="date">
+                    <label for="fecha">
+                    <div class="opciones de genero">
+                        <input type="radio" id="masc" name="genero" value="Masculino">
+                        <label for="masc">Masculino</label>
+                        <input type="radio" id="fem" name="genero" value="Feminino">
+                        <label for="fem">Feminino</label>
+                        
+                        
+                        
+                    </div>
+    </div>
+    
+        </section>
+        <button type="submit" class="boton-enviar">Enviar</button>
+         </form>
+         </section>
+    
+
+          </main> 
+    
+</body>
+</html>
+<style>
+    body {
+        font-family: arial, sans-serif;
+        background-color: rgb(149, 177, 177);
+        padding: 20px;
+    }
+    header {
+        text-align: center;
+        margin-bottom: 30px;
+
+    }
+    .contenedor-principal{
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 30px;
+
+    } 
+    .seccion-tabla {
+        flex: 2;
+    }
+    table {
+        width: 100%;
+        border-collapse: colapse;
+        background-color: azure;
+        border: 1px solid black;
+    }
+    th, td {
+        border: 1px solid  black;
+        padding: 12px;
+        text-align: center;
+    }
+    .seccion-formulario { 
+        flex: 1;
+        background-color: azure;
+        padding: 20px;
+         border: 1px solid #ccc;
+        border-radius: 8px;
+    }
+    .campo label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+        color: #333;
+    }
+    .campo {
+        margin-bottom: 15px;
+    }
+input[type="text"],
+input[type="email"],
+input[type="date"] {
+    width: 100%;
+    padding: 8px;
+    border: 1 px solid#ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+
+}
+.radios {
+    display: flex;
+    gap: 10px;
+    align-items: center
+
+}
+.opciones de radio label {
+    display: inline;
+    font-weight: normal;
+}
+.botton-enviar {
+    width: 100%;
+    padding: 10px;background-color: #4f6855;
+    color: aquamarine;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10;
+}
+.botton-enviar.hover {
+    background-color: #0fda52;
+}
+
+
+    
+
+        
+
+        
+    
+
+    
+</style>

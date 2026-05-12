@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario de javascript</title>
+</head>
+<h3>formulario javascript</h3>
+<form id="my form" method="post">
+    <input type="text" name="username" placeholder="username">
+    <input type="submit" value="Send">
+</form>
+
+<body>
+    
+</body>
+</html>
+<script>
+    const formEl = document.getElementById("my form");
+    //console.log(formEl);
+    formEl.addEventListener("submit",(e)=>) {
+        e.preventDefault();
+        let formValues = e.target;
+        console.log("form values", formValues);
+        console.log(typeof formValues);
+
+    }
+    
+</script>

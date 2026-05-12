@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basico Conteiner Flex</title>
+</head>
+<body>
+    <div class="container">
+        <div class="item">Bloque 1</div>
+        <div class="item">Bloque 2</div>
+        <div class="item">Bloque 3</div>
+        <div class="item">Bloque 4</div>
+        <div class="item">Bloque 5</div>
+        <div class="item">Bloque 6</div>
+
+
+    </div>
+    
+    
+</body>
+</html>
+<style>
+.container{
+    display: flex;
+    border: dotted 1px black;
+    background-color: red;
+    max-width  : 800px;
+    margin: auto;
+    justify-content: space-around;
+    flex-wrap: wrap-reverse;
+
+      
+    
+}
+ .item {
+    border: solid 1px black;
+    background-color: rgb(122, 49, 49);
+    width: 300px;
+    height: 300px;
+    margin top: 100px;
+    display : flex;
+    flex-direction: column;
+    .item :first-order 0
+     }
+    
+    
+
+
+
+</style>    
