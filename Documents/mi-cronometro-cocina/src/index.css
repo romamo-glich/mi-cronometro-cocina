@@ -1,0 +1,73 @@
+/* --- index.css --- */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f6f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.tarjeta-cronometro {
+  background-color: #ffffff;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e1e4e8;
+  text-align: center;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin-top: 0;
+  margin-bottom: 25px;
+  /* CAMBIO: Letras del h2 en negro */
+  color: #000000; 
+}
+
+strong {
+  /* CAMBIO: Número en lila con efecto neón */
+  color: #a166ff; 
+  font-size: 2rem;
+  font-weight: bold;
+  text-shadow: 0 0 5px #bf94e4, 0 0 10px #bf94e4, 0 0 20px #a66fcc, 0 0 30px #a66fcc;
+  margin: 0 5px; /* Espacio alrededor del número */
+}
+
+.botonera-contenedor {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+button {
+  font-weight: 600;
+  padding: 8px 16px;
+  border: 1px solid #a5b9d8;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #abcae9; /* Gris suave de base */
+  color: #374151; /* Texto oscuro */
+  transition: all 0.2s ease-in-out;
+}
+
+/* CAMBIO: Efecto hover (pasar el mouse) para cambiar a lila */
+button:hover {
+  background-color: #e6d8f2; /* Lila muy suave de fondo */
+  border-color: #bf94e4; /* Borde lila */
+  color: #5c3a7a; /* Texto lila oscuro */
+  transform: translateY(-2px);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+button:active {
+  transform: translateY(0);
+}
